@@ -1,0 +1,77 @@
+ --> user api:
+ POST /user/createuser
+ GET /user/alluser
+ DELETE /user/deleteuser/:id
+ PUT /user/updateuser/:id
+
+ -->State API:
+ POST /state/createstate
+ GET /state/allstate
+ DELETE /state/deletestate/:id
+ DELETE /state/deletestate/:id
+
+ -->City API:
+ POST /city/newcity
+ GET /city/allcity
+ PUT /city/updatecity/:id
+ DELETE /city/deletecity/:id
+
+
+ -->Slot API:
+ POST /slot/createslot
+ GET /slot/allslots
+
+ PUT /slot/updateslot/:id
+ DELETE /slot/deleteslot/:id
+
+ -->Payment API:
+ POST /payment/createpayment
+ GET /payment/allpayments
+ PUT /payment/updatepayment/:id
+ DELETE /payment/deletepayment/:id
+
+-->Maintenance API:
+POST /maintenance/createmaintenance
+GET /maintenance/allmaintenance
+PUT /maintenance/updatemaintenance/:id
+DELETE /maintenance/deletemaintenance/:id
+
+-->FeedBack API:
+POST /feedback/createfeedback
+GET /feedback/allfeedback
+PUT /feedback/updatefeedback/:id
+DELETE /feedback/deletefeedback/:id
+
+-->Coach API:
+POST /coach/createcoach
+GET /coach/allcoach
+PUT /coach/updatecoach/:id
+DELETE /coach/deletecoach/:id
+
+-->Booking API:
+POST /booking/createbooking
+GET /booking/allbooking
+PUT /booking/updatebooking/:id
+DELETE /booking/deletebooking/:id
+
+-->Arena API:
+POST /arena/addarena
+GET /arena/allarena
+PUT /arena/updatearena/:id
+DELETE /arena/deletearena/:id
+GET /arena/city/:cityId
+
+-->Mysession API:
+
+GET/session/allsession
+DELETE/session/deletesession
+
+
+
+
+
+
+
+
+
+
